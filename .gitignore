@@ -20,13 +20,7 @@ __pycache__/
 htmlcov/
 venv/
 env/
-.env
-
-# Data (Datasets should not be pushed)
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+.env*
 
 # ML
 *.pt
